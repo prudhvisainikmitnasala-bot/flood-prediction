@@ -1,0 +1,7 @@
+Rainfall_mm,River_Level_m,Humidity_Pct,Flood_Occurred
+120,4.5,85,1
+20,1.2,45,0
+150,5.2,90,1
+45,2.1,60,0
+85,3.4,75,0
+200,6.1,95,1
